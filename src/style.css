@@ -1,0 +1,344 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Carattere&display=swap');
+
+* {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: montserrat, sans-serif;
+  width: auto;
+}
+
+:root {
+  --header-text: #111;
+  --white: #fff;
+  --para-text: #666666;
+  --button-text: #0D6EFD;
+  --icon-color-1: #CA1515;
+  --icon-color-2: #212529;
+  --rating-color: #FF9529;
+}
+
+/* Basic Styling */
+ul li {
+  list-style: none;
+}
+
+i {
+  color: var(--icon-color-2);
+  font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+}
+
+@media screen and (min-width: 992px) {
+  .ms-lg-8 {
+    margin-left: 8rem;
+  }
+  .mt-lg-15 {
+    margin-top: 15rem;
+  }
+  .fs-lg-4{
+    font-size: 5rem;
+    line-height: 6rem;
+  }
+  .w-10{
+    max-width: 10rem;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .w-10{
+    width: 100%;
+  }
+
+  .ms-lg-8{
+    margin-right: 2rem;
+  } 
+  .fs-lg-4{
+    font-size: 2rem;
+  }
+}
+
+
+
+/* Navbar Styling */
+.navbar-nav .active{
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  color: var(--header-text);
+}
+
+.navbar-nav .nav-link:hover {
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+.navbar .nav-right h6{
+    font-size: 0.9rem;
+    color: var(--para-text);
+}
+
+.navbar .nav-right h6 a{
+    font-size: 0.8rem;
+    color: var(--para-text);
+}
+
+.navbar .nav-right .icons a i{
+    font-size: 1.2rem;
+    color: #000;
+}
+
+/* Categories Section Styling */
+.categories .row .card h1{
+  font-family: 'Carattere', cursive;
+  color: var(--header-text);
+}
+
+.categories .row .card h4{
+  font-size: 1.5rem;
+  line-height: 2rem;
+  color: var(--header-text);
+}
+
+.categories .row .card p{
+  font-size: 1rem;
+  color: var(--para-text);
+}
+
+.categories .row .card a{
+  color: var(--header-text);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+
+
+/* Product Section Styling */
+.products .section-title{
+  color: var(--header-text);
+}
+
+.products .section-title span{
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+.products .filter-controls li a{
+  color: var(--header-text);
+}
+
+.products .filter-controls .active{
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+.products .products-list .card .card-header{
+  width: fit-content;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: var(--white);
+  background: green;
+}
+
+.products .products-list .card .sale{
+  background: var(--icon-color-1);
+}
+
+.products .products-list .card .hover-icons{
+  position: absolute;
+  top: 18rem;
+}
+
+.products .products-list .card .hover-icons{
+  visibility: hidden;
+}
+
+.products .products-list .card:hover .hover-icons{
+  visibility: visible;
+}
+
+.products .products-list .card .hover-icons li{
+  width: 3rem;
+  height: 3rem;
+  background: var(--white);
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.products .products-list .card .hover-icons li:hover{
+  background-color: var(--icon-color-1);
+}
+
+.products .products-list .card .hover-icons li a i{
+  font-size: 1.2rem;
+  color: var(--header-text);
+  margin-top: 0.8rem;
+  background: transparent;
+}
+
+.products .products-list .card .card-body .card-title{
+  font-size: 1rem;
+  line-height: 1.1rem;
+  color: var(--header-text);
+}
+
+.products .products-list .card .card-body .rating i{
+  color: var(--rating-color);
+  font-size: 0.7rem;
+}
+
+.products .products-list .card .card-body .price{
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: var(--header-text);
+}
+
+.products .products-list .card .card-body .sale-price{
+  color: var(--icon-color-1);
+}
+
+.products .products-list .card .card-body .sale-price span{
+  font-size: 0.9rem;
+  text-decoration: line-through;
+  color: var(--para-text);
+}
+
+
+/* Banner Section Styling */
+
+.banner .container .card .card-title{
+  color: var(--icon-color-1);
+}
+
+.banner .container .card .card-text{
+  color: var(--header-text);
+  font-family: Carattere, cursive;
+}
+
+.banner .container .card a{
+  color: var(--header-text);
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+
+/* Trend Section Styling */
+.trend .container .trend-content .section-title{
+  font-size: 1.5rem;
+  line-height: 1.9rem;
+  color: var(--header-text);
+}
+
+.trend .container .trend-content .section-title span{
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+.trend .container .trend-content .card .card-body .card-title{
+  font-size: 0.8rem;
+  color: var(--header-text);
+}
+
+.trend .container .trend-content .card .card-body .rating i{
+  color: var(--rating-color);
+  font-size: 0.7rem;
+}
+
+.trend .container .trend-content .card .card-body .price{
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: var(--header-text);
+}
+
+
+/* Discount Section Styling */
+.discount .container .card .card-body span{
+  font-size: 0.75rem;
+}
+
+.discount .container .card .card-body h2{
+  font-size: 3rem;
+  font-family: Carattere, cursive;
+  color: var(--icon-color-1);
+}
+
+.discount .container .card .card-body h5{
+  color: var(--icon-color-1);
+}
+
+.discount .container .card .card-body h5 span{
+  color: var(--header-text);
+}
+
+.discount .container .card a{
+  color: var(--header-text);
+  text-decoration: underline var(--icon-color-1) 2px;
+}
+
+
+/* Services Section Styling */
+.services .container .services-item .icon i{
+  color: var(--icon-color-1);
+}
+
+.services .container .services-item .text-box h6{
+  color: var(--header-text);
+}
+
+.services .container .services-item .text-box p{
+  font-size: 0.875rem;
+  line-height: 1rem;
+  color: var(--para-text);
+}
+
+/* Insta Section Styling */
+.insta .container .insta-item .card .hover-text{
+  margin-top: 8rem;
+  left: 2.1rem;
+  visibility: hidden;
+}
+
+.insta .container .insta-item .card:hover .hover-text{
+  visibility: visible;
+}
+
+.insta .container .insta-item .card .icon i{
+  color: var(--header-text);
+}
+
+.insta .container .insta-item .card a{
+  color: var(--header-text);
+}
+
+.insta .container .insta-item .card:hover .image-box{
+  opacity: 15%;
+}
+
+/* Footer Section Styling */
+.footer .container p{
+  color: var(--para-text);
+}
+
+.footer .container h6{
+  font-family: montserrat, sans-serif;
+  color: var(--header-text);
+}
+
+.footer .container li a{
+  color: var(--para-text);
+}
+
+.footer .container .footer-newsletter .site-btn{
+  background-color: var(--icon-color-1);
+}
+
+.footer .container .footer-copyright-text p i{
+  color: var(--icon-color-1);
+}
